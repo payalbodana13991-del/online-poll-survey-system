@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Online Poll & Survey System</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="container">
+
+    <h1>Online Poll & Survey System</h1>
+
+    <form id="surveyForm">
+
+        <label>Name</label>
+        <input type="text" id="name" required>
+
+        <label>1. How do you rate our website?</label>
+
+        <input type="radio" name="rating" value="Excellent"> Excellent<br>
+        <input type="radio" name="rating" value="Good"> Good<br>
+        <input type="radio" name="rating" value="Average"> Average<br>
+
+        <br>
+
+        <label>2. Which features do you like?</label>
+
+        <input type="checkbox"> Easy Design<br>
+        <input type="checkbox"> Fast Performance<br>
+        <input type="checkbox"> User Friendly<br>
+
+        <br>
+
+        <label>3. Your Feedback</label>
+
+        <textarea id="feedback"></textarea>
+
+        <br><br>
+
+        <button type="submit">Submit Survey</button>
+
+    </form>
+
+    <p id="message"></p>
+
+</div>
+
+<script src="script.js"></script>
+
+</body>
+</html>
